@@ -1,3 +1,8 @@
+# Web-Technology-Lab
+# Lab Question 4
+**Name:** Balanjaneya Manikanta Kilari  
+**Registration No:** 24BCA7086  
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
