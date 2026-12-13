@@ -123,6 +123,7 @@
 
 </body>
 </html>
+
 ```
 
 ## 2. CSS Source Code (`style.css`)
@@ -276,6 +277,7 @@ input::placeholder {
 .btn-create:hover {
     background-color: #169c7b;
 }
+
 ```
 ## 3. Output
 <!-- Drag and drop your Lab 2 output PDF or screenshot on the line below -->
