@@ -5,8 +5,6 @@
 
 ## 1. HTML Source Code (`index.html`)
 ```html
-<!-- Paste your index.html code here -->
-```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -125,12 +123,10 @@
 
 </body>
 </html>
-'''
+```
 
 ## 2. CSS Source Code (`style.css`)
 ```css
-/* Paste your CSS code here */
-```
 * {
     box-sizing: border-box;
     margin: 0;
@@ -280,7 +276,7 @@ input::placeholder {
 .btn-create:hover {
     background-color: #169c7b;
 }
-'''
+```
 ## 3. Output
 <!-- Drag and drop your Lab 2 output PDF or screenshot on the line below -->
 [LAB-2 Create Account Output.pdf](https://github.com/user-attachments/files/36288476/LAB-2.Create.Account.Output.pdf)
