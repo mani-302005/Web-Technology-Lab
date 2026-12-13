@@ -56,3 +56,5 @@
 
 ## 
 Ouput pdf view in LAB-1 Index Output 
+[LAB-1 Index Output.pdf](https://github.com/user-attachments/files/36287792/LAB-1.Index.Output.pdf)
+
