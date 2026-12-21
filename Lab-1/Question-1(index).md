@@ -1,4 +1,4 @@
-# Lab Question 1: Create a Basic Webpage Layout
+# Lab-1 Question 1: Create a Basic Webpage Layout
 **Name:** Balanjaneya Manikanta Kilari  
 **Registration No:** 24BCA7086  
 
