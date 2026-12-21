@@ -1,4 +1,4 @@
-# Lab Question 2: Build a Simple Student Information Form
+# Lab-1 Question 2: Build a Simple Student Information Form
 **Name:** Balanjaneya Manikanta Kilari  
 **Registration No:** 24BCA7086  
 
