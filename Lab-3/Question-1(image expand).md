@@ -105,4 +105,5 @@ function removeActiveClasses() {
 
 ## 4. Output
 <img width="1867" height="932" alt="image" src="https://github.com/user-attachments/assets/d968535a-5ac8-4f0c-b760-7cef94d2c995" />
+<img width="1895" height="940" alt="image" src="https://github.com/user-attachments/assets/e4c7d540-d3d3-4430-a69d-f2058b978cbc" />
 
