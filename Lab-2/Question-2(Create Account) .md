@@ -1,5 +1,5 @@
 # Web-Technology-Lab
-# Lab Question 4
+# Lab-2 Question 2
 **Name:** Balanjaneya Manikanta Kilari  
 **Registration No:** 24BCA7086  
 
